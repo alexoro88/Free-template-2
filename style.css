@@ -1,0 +1,50 @@
+*{
+    font-family: Manrope;
+    color: black;
+    margin: 0;
+    padding: 0;
+}
+
+a{
+    text-decoration: none;
+}
+
+/* ---------------------------------------- */
+/*                  NAVBAR                  */
+/* ---------------------------------------- */
+
+.header{
+    display: flex;
+    height: 4rem;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1rem;
+}
+
+.logo{
+    height: 2rem;
+}
+
+.nav-container{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-item{
+    font-weight: 600;
+}
+
+
+
+/* ---------------------------------------- */
+/*             RESPONSIVE MOBILE            */
+/* ---------------------------------------- */
+
+
+
+
+
+/* ---------------------------------------- */
+/*             RESPONSIVE TABLE             */
+/* ---------------------------------------- */
